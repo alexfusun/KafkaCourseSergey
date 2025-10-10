@@ -1,4 +1,4 @@
-package com.alexfu.products.service;
+package com.alexfu.core;
 
 import java.math.BigDecimal;
 
